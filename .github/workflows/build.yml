@@ -14,10 +14,11 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
-      - name: Install Gradle and build
-        run: |
-          sudo apt-get update && sudo apt-get install -y gradle
-          gradle shadowJar --no-daemon
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.11.1"
+      - name: Build with Gradle
+        run: gradle shadowJar --no-daemon --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: DiscordAvatarGate-jar
