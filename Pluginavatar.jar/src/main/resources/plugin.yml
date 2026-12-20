@@ -1,9 +1,0 @@
-name: DiscordAvatarGate
-version: 1.0.0
-main: pl.twojserwer.dcgate.DiscordAvatarGate
-api-version: "1.21"
-authors: [TwojNick]
-commands:
-  dcgate:
-    description: Zarządzanie pluginem DiscordAvatarGate
-    permission: dcgate.admin
